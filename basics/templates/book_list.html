@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book List</title>
+</head>
+<body>
+    <h1>Kitoblar ro‘yxati</h1>
+    <ul>
+        {% for book in books %}
+            <li>
+                <strong>{{ book.title }}</strong> — {{ book.author }}  
+                ({{ book.published_date }})
+            </li>
+        {% empty %}
+            <p>Hozircha kitoblar yo‘q.</p>
+        {% endfor %}
+    </ul>
+</body>
+</html>
